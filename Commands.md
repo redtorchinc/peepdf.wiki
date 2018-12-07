@@ -175,9 +175,8 @@ Usage: decrypt $password
 
 Decrypts the file with the specified password
 ```
-<br />
-### embed ###
 ```
+### embed ###
 Usage: embed [-x] filename [file_type]
 
 Embed the specified file in the actual PDF file. The default type is "application/pdf".
