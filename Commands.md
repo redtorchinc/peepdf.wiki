@@ -175,8 +175,10 @@ Usage: decrypt $password
 
 Decrypts the file with the specified password
 ```
-```
+[Index](#showing-information)
+<br />
 ### embed ###
+```
 Usage: embed [-x] filename [file_type]
 
 Embed the specified file in the actual PDF file. The default type is "application/pdf".
@@ -543,6 +545,7 @@ function datagood(a, b) {
     return a;
 }
 ```
+[Index](#showing-information)
 <br />
 ### js\_code ###
 ```
@@ -637,6 +640,7 @@ rop9 += unescape("%ua713%u4a82");
 rop9 += unescape("%u1f90%u4a80"); 
 [...]
 ```
+[Index](#showing-information)
 <br />
 ### js\_join ###
 ```
@@ -687,6 +691,7 @@ PPDF> js_vars obj_size
 
 844
 ```
+[Index](#showing-information)
 <br />
 ### log ###
 ```
