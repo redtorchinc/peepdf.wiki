@@ -1,6 +1,7 @@
 # Console commands #
 <br />
 There are a lot of commands that can be used in the interactive console of peepdf and here there is an explanation of all of them:
+
 ### Showing information ###
   * [bytes](#bytes)
   * [changelog](#changelog)
